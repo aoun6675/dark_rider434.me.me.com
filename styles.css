@@ -1,0 +1,5 @@
+body{background:#111;color:#fff;font-family:arial;text-align:center;margin:0;padding:0}
+header{background:#222;padding:20px}
+nav a{color:#0ff;margin:0 10px;text-decoration:none}
+main{padding:40px}
+button{background:#0f0;color:#000;padding:10px 20px;border:none;border-radius:5px;cursor:pointer}
